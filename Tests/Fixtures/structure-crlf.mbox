@@ -1,0 +1,79 @@
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: First
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/plain; charset=utf-8
+
+Hello.
+
+From here on this is body text.
+From the desk of Alex
+>From quoted line
+
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Second
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/plain; charset=utf-8
+
+Line one
+Line two   with   spaces
+
+
+
+After blank lines
+	tabbed
+
+From MAILER-DAEMON
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Separator without a time
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+
+Body
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Third
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/plain; charset=utf-8
+
+Body has a false separator:
+
+From noon to 10:30:00 we meet
+still going
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Empty body
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/plain; charset=utf-8
+
+
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: No blank line after headers
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+This line is not a header
+
+Rest of body
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Last
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/plain; charset=utf-8
+
+The end
+

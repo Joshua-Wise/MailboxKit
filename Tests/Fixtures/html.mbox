@@ -1,0 +1,154 @@
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Styles
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/html; charset=utf-8
+
+<h1>Heading one</h1><h2>Two</h2><h3>Three</h3><h5>Five</h5><p><b>bold</b> <i>italic</i> <u>under</u> <s>strike</s> <code>code</code> <b><i>both</i></b> <small>small</small> <big>big</big> x<sub>2</sub></p><p style="color:#c00;font-size:18pt;text-align:center">Styled</p><p style="color:white">White text</p><p><font color="blue" size="5">Font tag</font> <span style="font-weight:700;font-family:Courier">mono bold</span></p><p align=right>Right</p><pre>pre  formatted
+   text</pre><hr>after rule
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Links
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/html; charset=utf-8
+
+<p>Visit <a href="https://example.com/path?a=1&amp;b=2">the site</a>, <a href="mailto:a@example.com">mail</a>, <a href="javascript:void(0)">script</a>, <a href="https://example.com/with space">space</a>, <a href="/relative">relative</a>.</p><p><a href="https://example.com/long">a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines a long link that wraps over several lines </a></p>
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Lists
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/html; charset=utf-8
+
+<ul><li>One<li>Two<ul><li>Nested</li></ul></li></ul><ol start=5><li>Five</li><li><p>Six</p></li></ol><li>Orphan</li><dl><dt>Term<dd>Definition</dl>
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Quotes
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/html; charset=utf-8
+
+<div>Reply</div><blockquote>Level one<blockquote>Level two</blockquote></blockquote><div>On Monday, Alex wrote:</div>
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Data table
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/html; charset=utf-8
+
+<p>Before</p><table border=1><tr><th>Name<th>Score</tr><tr><td>Ann<td>10</tr><tr><td rowspan=2>Bob</td><td>7</td></tr><tr><td>8</td></tr><tr><td colspan=2>Total</td></tr><tr><td></td><td>&nbsp;</td></tr></table><p>After</p>
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Wide table
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/html; charset=utf-8
+
+<table border=1><tr><td>c0</td><td>c1</td><td>c2</td><td>c3</td><td>c4</td><td>c5</td><td>c6</td><td>c7</td><td>c8</td><td>c9</td><td>c10</td><td>c11</td><td>c12</td><td>c13</td></tr></table>
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Layout table
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/html; charset=utf-8
+
+<table><tr><td>Left</td><td>Right</td></tr><tr><td>A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. A long cell. </td><td>Next</td></tr></table><table><tr><td><table border=1><tr><td>inner</td></tr></table></td></tr></table>
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Hidden content
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/html; charset=utf-8
+
+<div style="display:none">display none</div><span style="font-size:0">zero size</span><p hidden>hidden attribute</p><p style="visibility:hidden">invisible</p><div style="max-height:0px">clipped</div><p>Visible</p>
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Skipped elements
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/html; charset=utf-8
+
+<head><title>Title text</title></head><style>p{color:red}</style><script>var a = '<p>no</p>';</script><svg><text>svg text</text></svg><select><option>option text</option></select><textarea>area text</textarea><object>object text</object><iframe>frame text</iframe><p>Kept</p>
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Entities
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/html; charset=utf-8
+
+<p>&amp; &lt;tag&gt; &quot;q&quot; &copy; &euro; &#8212; &#x2014; &#150; &nbsp;&bogus; &amp;amp; AT&T &eacute; &#0; soft&shy;hyphen zero&#8203;width</p>
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Images
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/html; charset=utf-8
+
+<p><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAeCAIAAADRv8uKAAAOOUlEQVR4AQEuDtHxAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e5NnC/WD0i1QAAAAASUVORK5CYII="><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAeCAIAAADRv8uKAAAOOUlEQVR4AQEuDtHxAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e5NnC/WD0i1QAAAAASUVORK5CYII=" width="20"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAAD0lEQVR4AQEEAPv/AAAAAAAEAAFlScNgAAAAAElFTkSuQmCC" alt="tiny"><img src="https://example.com/remote.png" alt="Remote picture"><img src="https://example.com/none.png"><img src="data:image/png;base64,AAAA" alt="broken"><img src="x" alt="aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"></p>
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Malformed
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/html; charset=utf-8
+
+<p>Unclosed <b>bold <i>both</p><div>next</b> line</div></table></td>5 < 6 and 7 > 3 <3 <a href='https://example.com>broken quote
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Comments
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/html; charset=utf-8
+
+<!-- comment --><p>One</p><!--[if mso]><p>Conditional</p><![endif]--><?xml version='1.0'?><p>Two</p><!DOCTYPE html>
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Deeply nested
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/html; charset=utf-8
+
+<div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div><div>deep</div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div></div>
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Breaks
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/html; charset=utf-8
+
+a<br>b<br><br>c<br><br><br><br>d<p></p><p>e</p><p>&nbsp;</p>f
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Right to left
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/html; charset=utf-8
+
+<p dir="rtl">שלום مرحبا mixed</p>
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Empty HTML
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/html; charset=utf-8
+
+<html><body></body></html>
+

@@ -1,0 +1,3 @@
+* text=auto
+# Fixtures are byte-exact: line endings are part of what they test.
+*.mbox -text

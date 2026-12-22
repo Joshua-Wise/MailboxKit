@@ -1,0 +1,125 @@
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Date 00
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: text/plain; charset=utf-8
+
+date: Mon, 15 Jan 2024 10:00:00 -0600
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Date 01
+Date: Mon, 15 Jan 2024 23:30:00 +0900
+Content-Type: text/plain; charset=utf-8
+
+date: Mon, 15 Jan 2024 23:30:00 +0900
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Date 02
+Date: 15 Jul 2024 08:05 EDT
+Content-Type: text/plain; charset=utf-8
+
+date: 15 Jul 2024 08:05 EDT
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Date 03
+Date: Mon, 15 Jan 24 10:00:00 GMT
+Content-Type: text/plain; charset=utf-8
+
+date: Mon, 15 Jan 24 10:00:00 GMT
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Date 04
+Date: Mon, 15 Jan 2024 10:00:00 +0000 (UTC)
+Content-Type: text/plain; charset=utf-8
+
+date: Mon, 15 Jan 2024 10:00:00 +0000 (UTC)
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Date 05
+Date: 2024-01-15 10:00:00
+Content-Type: text/plain; charset=utf-8
+
+date: 2024-01-15 10:00:00
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Date 06
+Date: Sun, 10 Mar 2024 02:30:00 -0600
+Content-Type: text/plain; charset=utf-8
+
+date: Sun, 10 Mar 2024 02:30:00 -0600
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Date 07
+Date: Mon, 15 Jan 2024 10:00:00
+Content-Type: text/plain; charset=utf-8
+
+date: Mon, 15 Jan 2024 10:00:00
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Date 08
+Date: Tue, 31 Dec 1985 23:59:60 PST
+Content-Type: text/plain; charset=utf-8
+
+date: Tue, 31 Dec 1985 23:59:60 PST
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Date 09
+Date: Mon, 99 Foo 2024 10:00:00 +0000
+Content-Type: text/plain; charset=utf-8
+
+date: Mon, 99 Foo 2024 10:00:00 +0000
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Date 10
+Date: yesterday
+Content-Type: text/plain; charset=utf-8
+
+date: yesterday
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Date 11
+Date: Mon Jan 15 10:00:00 2024
+Content-Type: text/plain; charset=utf-8
+
+date: Mon Jan 15 10:00:00 2024
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Date 12
+Content-Type: text/plain; charset=utf-8
+
+date: None
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Date 13
+Date: 
+Content-Type: text/plain; charset=utf-8
+
+date: 
+

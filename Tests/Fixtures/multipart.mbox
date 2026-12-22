@@ -1,0 +1,632 @@
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Alternative
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: multipart/alternative; boundary="outer"
+
+--outer
+Content-Type: text/plain; charset=utf-8
+
+Plain version
+--outer
+Content-Type: text/html; charset=utf-8
+
+<p>HTML <b>version</b></p>
+--outer--
+
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Alternative with invite
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: multipart/alternative; boundary="outer"
+
+--outer
+Content-Type: text/plain; charset=utf-8
+
+Plain version
+--outer
+Content-Type: text/html; charset=utf-8
+
+<p>HTML <b>version</b></p>
+--outer
+Content-Type: text/calendar; method=REQUEST
+
+BEGIN:VCALENDAR
+END:VCALENDAR
+--outer--
+
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Alternative plain only
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: multipart/alternative; boundary="outer"
+
+--outer
+Content-Type: text/plain; charset=utf-8
+
+Plain version
+--outer--
+
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Related
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: multipart/related; boundary="outer"
+
+--outer
+Content-Type: text/html; charset=utf-8
+
+<p>Inline <img src="cid:pic1"> and missing <img src="cid:none" alt="missing picture"></p>
+--outer
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-ID: <pic1>
+
+iVBORw0KGgoAAAANSUhEUgAAACgAAAAeCAIAAADRv8uKAAAOOUlEQVR4AQEuDtHxAMgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDI
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e5NnC/WD0i1QAAAAASUVORK5CYII=
+
+--outer--
+
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Mixed, alternative, related
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: multipart/mixed; boundary="outer"
+
+--outer
+Content-Type: multipart/alternative; boundary="alt"
+
+--alt
+Content-Type: text/plain; charset=utf-8
+
+Plain version
+--alt
+Content-Type: multipart/related; boundary="rel"
+
+--rel
+Content-Type: text/html; charset=utf-8
+
+<p>Logo: <img src="cid:logo@example.com" alt="Logo"> done</p>
+--rel
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-ID: <logo@example.com>
+Content-Disposition: inline
+
+iVBORw0KGgoAAAANSUhEUgAAACgAAAAeCAIAAADRv8uKAAAOOUlEQVR4AQEuDtHxAMgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDI
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e5NnC/WD0i1QAAAAASUVORK5CYII=
+
+--rel--
+
+--alt--
+
+--outer
+Content-Type: text/plain; name="notes.txt"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="notes.txt"
+
+Tm90ZXM=
+
+--outer--
+
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Several bodies
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: multipart/mixed; boundary="outer"
+
+--outer
+Content-Type: text/plain; charset=utf-8
+
+Plain version
+--outer
+Content-Type: text/html; charset=utf-8
+
+<p>HTML <b>version</b></p>
+--outer
+Content-Type: text/plain
+
+Footer text
+--outer--
+
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Missing closing boundary
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: multipart/mixed; boundary="outer"
+
+--outer
+Content-Type: text/plain; charset=utf-8
+
+Plain version
+--outer
+Content-Type: text/plain
+
+Runs to the end
+
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Boundary parameter missing
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: multipart/mixed
+
+--x
+
+raw parts
+--x--
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Similar boundaries
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: multipart/mixed; boundary="outer"
+
+--outer
+Content-Type: text/plain; charset=utf-8
+
+Plain version
+--outer
+Content-Type: multipart/mixed; boundary="outer-inner"
+
+--outer-inner
+Content-Type: text/plain
+
+Inner text
+--outer-inner--
+
+--outer--
+
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Too deep
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: multipart/mixed; boundary="none"
+
+Content-Type: multipart/mixed; boundary="level19"
+
+--level19
+Content-Type: multipart/mixed; boundary="level18"
+
+--level18
+Content-Type: multipart/mixed; boundary="level17"
+
+--level17
+Content-Type: multipart/mixed; boundary="level16"
+
+--level16
+Content-Type: multipart/mixed; boundary="level15"
+
+--level15
+Content-Type: multipart/mixed; boundary="level14"
+
+--level14
+Content-Type: multipart/mixed; boundary="level13"
+
+--level13
+Content-Type: multipart/mixed; boundary="level12"
+
+--level12
+Content-Type: multipart/mixed; boundary="level11"
+
+--level11
+Content-Type: multipart/mixed; boundary="level10"
+
+--level10
+Content-Type: multipart/mixed; boundary="level09"
+
+--level09
+Content-Type: multipart/mixed; boundary="level08"
+
+--level08
+Content-Type: multipart/mixed; boundary="level07"
+
+--level07
+Content-Type: multipart/mixed; boundary="level06"
+
+--level06
+Content-Type: multipart/mixed; boundary="level05"
+
+--level05
+Content-Type: multipart/mixed; boundary="level04"
+
+--level04
+Content-Type: multipart/mixed; boundary="level03"
+
+--level03
+Content-Type: multipart/mixed; boundary="level02"
+
+--level02
+Content-Type: multipart/mixed; boundary="level01"
+
+--level01
+Content-Type: multipart/mixed; boundary="level00"
+
+--level00
+Content-Type: text/plain; charset=utf-8
+
+At the bottom
+--level00--
+
+--level01--
+
+--level02--
+
+--level03--
+
+--level04--
+
+--level05--
+
+--level06--
+
+--level07--
+
+--level08--
+
+--level09--
+
+--level10--
+
+--level11--
+
+--level12--
+
+--level13--
+
+--level14--
+
+--level15--
+
+--level16--
+
+--level17--
+
+--level18--
+
+--level19--
+
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Nested twenty levels
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: multipart/mixed; boundary="top"
+
+--top
+Content-Type: multipart/mixed; boundary="level19"
+
+--level19
+Content-Type: multipart/mixed; boundary="level18"
+
+--level18
+Content-Type: multipart/mixed; boundary="level17"
+
+--level17
+Content-Type: multipart/mixed; boundary="level16"
+
+--level16
+Content-Type: multipart/mixed; boundary="level15"
+
+--level15
+Content-Type: multipart/mixed; boundary="level14"
+
+--level14
+Content-Type: multipart/mixed; boundary="level13"
+
+--level13
+Content-Type: multipart/mixed; boundary="level12"
+
+--level12
+Content-Type: multipart/mixed; boundary="level11"
+
+--level11
+Content-Type: multipart/mixed; boundary="level10"
+
+--level10
+Content-Type: multipart/mixed; boundary="level09"
+
+--level09
+Content-Type: multipart/mixed; boundary="level08"
+
+--level08
+Content-Type: multipart/mixed; boundary="level07"
+
+--level07
+Content-Type: multipart/mixed; boundary="level06"
+
+--level06
+Content-Type: multipart/mixed; boundary="level05"
+
+--level05
+Content-Type: multipart/mixed; boundary="level04"
+
+--level04
+Content-Type: multipart/mixed; boundary="level03"
+
+--level03
+Content-Type: multipart/mixed; boundary="level02"
+
+--level02
+Content-Type: multipart/mixed; boundary="level01"
+
+--level01
+Content-Type: multipart/mixed; boundary="level00"
+
+--level00
+Content-Type: text/plain; charset=utf-8
+
+At the bottom
+--level00--
+
+--level01--
+
+--level02--
+
+--level03--
+
+--level04--
+
+--level05--
+
+--level06--
+
+--level07--
+
+--level08--
+
+--level09--
+
+--level10--
+
+--level11--
+
+--level12--
+
+--level13--
+
+--level14--
+
+--level15--
+
+--level16--
+
+--level17--
+
+--level18--
+
+--level19--
+
+--top--
+
+
+From sender@example.com Mon Jan 15 10:00:00 2024
+From: Alex Sender <alex@example.com>
+To: Robin Reader <robin@example.com>
+Subject: Image as attachment referenced by cid
+Date: Mon, 15 Jan 2024 10:00:00 -0600
+Content-Type: multipart/mixed; boundary="outer"
+
+--outer
+Content-Type: text/html
+
+<p>See <img src="cid:att1"></p>
+--outer
+Content-Type: image/png; name="a.png"
+Content-Transfer-Encoding: base64
+Content-ID: <att1>
+Content-Disposition: attachment; filename="a.png"
+
+iVBORw0KGgoAAAANSUhEUgAAACgAAAAeCAIAAADRv8uKAAAOOUlEQVR4AQEuDtHxAMgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDI
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eAMgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHgDIHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eAMgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsgeHsge
+HsgeHsgeHsgeHsgeHsgeHgDIHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7IHh7I
+Hh7IHh7IHh7IHh7IHh7IHh7IHh7IHh4AyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e
+yB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4eyB4e5NnC/WD0i1QAAAAASUVORK5CYII=
+
+--outer--
+
+
