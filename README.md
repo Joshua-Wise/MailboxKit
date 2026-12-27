@@ -21,6 +21,29 @@ for summary in index.emails {
 
 Bodies and attachments are decoded only when you call `load`, so memory use follows the number of messages, not the size of the file.
 
+## API
+
+| Module | Type | Use |
+|---|---|---|
+| MailboxKit | `MappedFile` | Opens a file as read-only mapped memory |
+| MailboxKit | `MBOXIndexer` | `index` lists the messages, `load` decodes one, `searchBodies` finds text in bodies |
+| MailboxKit | `EmailSummary` | Subject, sender, recipients, date, attachment names and position in the file |
+| MailboxKit | `ParsedEmail`, `BodySegment`, `EmailAttachment` | A decoded message |
+| MailboxKit | `TextDecoding` | Decodes bytes in a named character set |
+| MailboxKit | `CancelFlag`, `MBOXError` | Cancellation and errors |
+| MailboxKitAppKit | `HTMLConverter`, `HTMLRenderContext` | Email HTML to `NSAttributedString` |
+| MailboxKitAppKit | `EmailFonts` | The fonts used for the converted text |
+
+The API may change between minor versions until 1.0.
+
+## Installation
+
+```swift
+.package(url: "https://github.com/Joshua-Wise/MailboxKit.git", exact: "0.1.0")
+```
+
+## Known issues
+
 Some content is shortened or left out by design or by omission. Read [KNOWN_ISSUES.md](KNOWN_ISSUES.md) before relying on complete output.
 
 ## Tests
