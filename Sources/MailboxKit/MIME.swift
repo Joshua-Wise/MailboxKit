@@ -211,16 +211,35 @@ nonisolated struct MIMEHeaders: Sendable {
     /// offset where the body begins.
     static func parse(_ span: ByteSpan, from start: Int = 0) -> (headers: MIMEHeaders, bodyStart: Int) {
         var headers = MIMEHeaders()
+        let bodyStart = scan(span, from: start, maxValueBytes: maxValueBytes) { name, value in
+            if headers.fields[name] == nil { headers.fields[name] = text(value) }
+        }
+        return (headers, bodyStart)
+    }
+
+    /// Every header in order, including repeats, with values at full length.
+    static func all(_ span: ByteSpan, from start: Int) -> [EmailHeader] {
+        var result: [EmailHeader] = []
+        _ = scan(span, from: start, maxValueBytes: .max) { name, value in
+            result.append(EmailHeader(name: name, value: text(value)))
+        }
+        return result
+    }
+
+    private static func text(_ value: [UInt8]) -> String {
+        TextDecoding.string(value, charset: nil).trimmingCharacters(in: .whitespacesAndNewlines)
+    }
+
+    /// Calls `field` with each header's lowercased name and unfolded value.
+    /// Returns the offset where the body begins.
+    private static func scan(_ span: ByteSpan, from start: Int, maxValueBytes: Int, field: (String, [UInt8]) -> Void) -> Int {
         var position = start
         var currentName: String?
         var currentValue = [UInt8]()
 
         func flush() {
             guard let name = currentName else { return }
-            if headers.fields[name] == nil {
-                let value = TextDecoding.string(currentValue, charset: nil)
-                headers.fields[name] = value.trimmingCharacters(in: .whitespacesAndNewlines)
-            }
+            field(name, currentValue)
             currentName = nil
             currentValue.removeAll(keepingCapacity: true)
         }
@@ -229,7 +248,7 @@ nonisolated struct MIMEHeaders: Sendable {
             let (contentEnd, next) = span.lineEnd(from: position)
             if contentEnd == position {
                 flush()
-                return (headers, next)
+                return next
             }
 
             let first = span[position]
@@ -259,13 +278,13 @@ nonisolated struct MIMEHeaders: Sendable {
                 // Not a header line: the blank separator line is missing, so
                 // treat everything from here on as the body.
                 flush()
-                return (headers, position)
+                return position
             }
             position = next
         }
 
         flush()
-        return (headers, span.count)
+        return span.count
     }
 
     private static let fromPrefix = Array("From ".utf8)

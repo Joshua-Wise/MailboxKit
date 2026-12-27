@@ -137,6 +137,22 @@ nonisolated extension EmailSummary {
     }
 }
 
+/// One header field of a message.
+public nonisolated struct EmailHeader: Sendable, Equatable {
+    /// Lowercased field name, such as `message-id`.
+    public var name: String
+    /// The value as written, with folded lines joined.
+    public var value: String
+
+    public init(name: String, value: String) {
+        self.name = name
+        self.value = value
+    }
+
+    /// The value with RFC 2047 encoded words decoded.
+    public var decodedValue: String { EncodedWords.decode(value) }
+}
+
 /// One displayable piece of a message body.
 public nonisolated struct BodySegment: Sendable {
     public var isHTML: Bool
