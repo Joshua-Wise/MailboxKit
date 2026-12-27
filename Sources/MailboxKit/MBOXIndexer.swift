@@ -305,6 +305,15 @@ public nonisolated enum MBOXIndexer {
         }
     }
 
+    /// Every header of a message in order, including repeats. Unlike the
+    /// fields of `EmailSummary`, values are not shortened. Headers of the
+    /// message's MIME parts are not included.
+    public static func headers(of summary: EmailSummary, files: [MappedFile]) -> [EmailHeader] {
+        guard summary.fileIndex < files.count else { return [] }
+        let message = files[summary.fileIndex].span.slice(summary.offset, summary.offset + summary.length)
+        return MIMEHeaders.all(message, from: headersStart(message))
+    }
+
     /// Decodes one message from the mapped file.
     public static func load(_ summary: EmailSummary, files: [MappedFile], options: LoadOptions) -> ParsedEmail {
         guard summary.fileIndex < files.count else {

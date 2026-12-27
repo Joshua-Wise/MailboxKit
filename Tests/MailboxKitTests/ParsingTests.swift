@@ -40,6 +40,39 @@ final class ParsingTests: XCTestCase {
         XCTAssertEqual(emails.first { $0.subject == "Quoted name" }?.senderName, "Last, First")
     }
 
+    func testAllHeaders() throws {
+        let (file, result) = try open("headers.mbox")
+        func headers(_ subject: String) throws -> [EmailHeader] {
+            let summary = try XCTUnwrap(result.emails.first { $0.subject.hasPrefix(subject) }, subject)
+            return MBOXIndexer.headers(of: summary, files: [file])
+        }
+        func values(_ name: String, _ subject: String) throws -> [String] {
+            try headers(subject).filter { $0.name == name }.map(\.value)
+        }
+        // Order is kept, names are lowercased and nothing is left out.
+        XCTAssertEqual(try headers("Copies").map(\.name),
+                       ["from", "to", "subject", "date", "cc", "bcc", "reply-to", "message-id", "content-type"])
+        XCTAssertEqual(try values("message-id", "Copies"), ["<copies@example.com>"])
+        XCTAssertEqual(try values("bcc", "Copies"), ["Hidden Person <hidden@example.com>"])
+        // Repeated headers are all returned.
+        XCTAssertEqual(try values("to", "Duplicate headers"), ["Robin Reader <robin@example.com>", "Second Recipient <second@example.com>"])
+        XCTAssertEqual(try values("subject", "Duplicate headers"), ["Duplicate headers", "Second subject"])
+        // Folded lines are joined; encoded words stay encoded until asked for.
+        XCTAssertEqual(try values("subject", "A subject that is"), ["A subject that is folded across three lines"])
+        let encoded = try XCTUnwrap(headers("Café menu").first { $0.name == "subject" })
+        XCTAssertTrue(encoded.value.hasPrefix("=?UTF-8?Q?"))
+        XCTAssertEqual(encoded.decodedValue, "Café menu and 日本語")
+        // Long values are not cut.
+        XCTAssertEqual(try values("x-padding", "Huge header").first?.count, 70_000)
+        // A summary from a file that was not passed in has no headers.
+        XCTAssertEqual(MBOXIndexer.headers(of: result.emails[0], files: []), [])
+    }
+
+    func testHeadersWithCRLF() throws {
+        let (file, result) = try open("structure-crlf.mbox")
+        XCTAssertEqual(MBOXIndexer.headers(of: result.emails[0], files: [file]).map(\.name), ["from", "to", "subject", "date", "content-type"])
+    }
+
     func testDates() throws {
         let dates = try open("dates.mbox").result.emails.map(\.date)
         XCTAssertEqual(dates[0], Date(timeIntervalSince1970: 1_705_334_400))

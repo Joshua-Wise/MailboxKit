@@ -26,9 +26,10 @@ Bodies and attachments are decoded only when you call `load`, so memory use foll
 | Module | Type | Use |
 |---|---|---|
 | MailboxKit | `MappedFile` | Opens a file as read-only mapped memory |
-| MailboxKit | `MBOXIndexer` | `index` lists the messages, `load` decodes one, `searchBodies` finds text in bodies |
+| MailboxKit | `MBOXIndexer` | `index` lists the messages, `load` decodes one, `headers` returns all of its headers, `searchBodies` finds text in bodies |
 | MailboxKit | `EmailSummary` | Subject, sender, recipients, date, attachment names and position in the file |
 | MailboxKit | `ParsedEmail`, `BodySegment`, `EmailAttachment` | A decoded message |
+| MailboxKit | `EmailHeader` | One header, as written and decoded |
 | MailboxKit | `TextDecoding` | Decodes bytes in a named character set |
 | MailboxKit | `CancelFlag`, `MBOXError` | Cancellation and errors |
 | MailboxKitAppKit | `HTMLConverter`, `HTMLRenderContext` | Email HTML to `NSAttributedString` |
@@ -39,7 +40,7 @@ The API may change between minor versions until 1.0.
 ## Installation
 
 ```swift
-.package(url: "https://github.com/Joshua-Wise/MailboxKit.git", exact: "0.1.0")
+.package(url: "https://github.com/Joshua-Wise/MailboxKit.git", exact: "0.2.0")
 ```
 
 ## Known issues
